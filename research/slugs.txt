@@ -1,0 +1,16 @@
+malee-premium malee-premium-apple-juice
+malee-premium malee-premium-lychee-mixed-with-fruit-juice
+malee-premium malee-premium-mixed-berry-juice
+malee-premium malee-premium-orange-juice
+malee-premium malee-premium-pomegranate-mixed-with-fruit-juice
+malee-premium malee-premium-red-grape-mixed-pear-juice
+malee-premium malee-premium-strawberry-mixed-with-fruit-juice
+malee-premium malee-premium-tomato-mixed-with-vegetable-juice
+malee-signature malee-signature-mandarin-flavored
+malee-signature malee-signature-sainampeung-flavored
+malee-signature malee-signature-tangerine-flavored
+malee-tropical malee-tropical-20-lychee-juice
+malee-tropical malee-tropical-20-passion-fruit-juice
+malee-tropical malee-tropical-20-sainampeung-juice
+malee-tropical malee-tropical-20-strawberry-juice
+malee-tropical malee-tropical-60-coconut-water
